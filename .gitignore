@@ -1,0 +1,13 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dependencies / build output (none required for this static site)
+node_modules/
+dist/
+*.log
+
+# Packaged archives
+*.zip
